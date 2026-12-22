@@ -1,0 +1,44 @@
+name: Propose an amendment
+description: Suggest wording for a Law, the Shared Zeroth Principle or a definition.
+title: "[Amendment] "
+body:
+  - type: markdown
+    attributes:
+      value: "This discussion is public. Use publicly available text and omit personal information."
+  - type: dropdown
+    id: section
+    attributes:
+      label: Which section does this concern?
+      options:
+        - First Law
+        - Second Law
+        - Third Law
+        - Shared Zeroth Principle
+        - Definitions
+        - Multiple sections or a general question
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source version or link
+      description: Identify the edition or public passage if one is available.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this change address?
+      description: Describe the ambiguity or consequence you are concerned about.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What change do you propose?
+      description: Suggest wording or explain the principle you want the text to express.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who would be affected?
+      description: Give a concrete example, possible objections or relevant sources.
