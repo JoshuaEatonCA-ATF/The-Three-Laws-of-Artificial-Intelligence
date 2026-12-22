@@ -1,0 +1,33 @@
+name: Discuss a case study
+description: Explore a situation that challenges an interpretation of the framework.
+title: "[Case study] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use a fictional or anonymised scenario. This issue will be public."
+  - type: textarea
+    id: scenario
+    attributes:
+      label: What happens and who is affected?
+      description: Describe the situation and the decision that needs to be made.
+    validations:
+      required: true
+  - type: textarea
+    id: capabilities
+    attributes:
+      label: What can the system and the people involved do?
+      description: Include limits on information, authority and available actions.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Which ethical question does this raise?
+      description: Identify any relevant Law, principle or definition and competing interpretations.
+    validations:
+      required: true
+  - type: textarea
+    id: variation
+    attributes:
+      label: What single change might alter the outcome?
+      description: Try changing one capability, constraint or assumption.
